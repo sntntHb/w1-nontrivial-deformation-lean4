@@ -1,0 +1,23 @@
+{
+  "title": "Nontrivial Deformation of the Resolved Conifold $W_1$ in Pure Lean 4",
+  "description": "This repository contains a complete, from-scratch, pure Lean 4 (Init-only) formalization resolving Question 10 (and documenting the resolution of Question 12) of Edoardo Ballico, Elizabeth Gasparim, and Francisco Rubilar, \"20 Open questions about deformations of compactifiable manifolds\" (arXiv:2004.11299, São Paulo J. Math. Sci. 15 (2021), 661–681; catalog ID FORM-21845).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2004.11299",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
