@@ -5,6 +5,7 @@
 [![unsolved-science PR #4853](https://img.shields.io/badge/unsolved--science-PR%20%234853-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4853)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Verify Lean 4](https://github.com/sntntHb/w1-nontrivial-deformation-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/w1-nontrivial-deformation-lean4/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25076032.svg)](https://doi.org/10.5281/zenodo.25076032)
 
 ## Overview
 
